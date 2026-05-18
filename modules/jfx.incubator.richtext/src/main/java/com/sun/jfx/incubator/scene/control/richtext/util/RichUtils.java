@@ -66,7 +66,6 @@ import javafx.scene.text.TextFlow;
 import com.sun.javafx.scene.text.TextFlowHelper;
 import com.sun.javafx.scene.text.TextLayout;
 import com.sun.javafx.scene.text.TextLine;
-import com.sun.javafx.util.ImageUtils;
 import com.sun.jfx.incubator.scene.control.richtext.VFlow;
 import jfx.incubator.scene.control.richtext.CodeArea;
 import jfx.incubator.scene.control.richtext.RichTextArea;
@@ -465,7 +464,7 @@ public final class RichUtils {
      * @throws IOException if an I/O error occurs
      */
     public static byte[] writeJPG(Image im) throws IOException {
-        return ImageUtils.writeImage(im, "JPG");
+        return null;
     }
 
     /**
@@ -476,7 +475,7 @@ public final class RichUtils {
      * @throws IOException if an I/O error occurs
      */
     public static byte[] writePNG(Image im) throws IOException {
-        return ImageUtils.writeImage(im, "PNG");
+        return null;
     }
 
     /**
